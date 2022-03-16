@@ -1,5 +1,3 @@
-# Requirement List
-
 De gebruiker moet
 - Kunnen aangeven welke shows hij/zij leuk vind, gezien heeft en wilt kijken.
 - Kunnen filteren.
