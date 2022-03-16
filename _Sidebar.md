@@ -4,7 +4,7 @@
  - [Wireframe](https://github.com/TeunvK/BlokTech/wiki/Wireframe)
 
 ## Config
- - Text editor
+ - Dev tooling
  - Version control
  - Coding standards
  - Linters
