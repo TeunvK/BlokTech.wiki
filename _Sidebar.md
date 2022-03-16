@@ -14,7 +14,7 @@
  - [NodeJS](https://github.com/TeunvK/BlokTech/wiki/NodeJS)
  - [Handlebars](https://github.com/TeunvK/BlokTech/wiki/Handlebars)
  - [Scss](https://github.com/TeunvK/BlokTech/wiki/Scss)
- - [Mongoose](https://github.com/TeunvK/BlokTech/wiki/Mongoose)
+ - [MongoDB + Mongoose](https://github.com/TeunvK/BlokTech/wiki/Mongoose)
 
 ## Application
  - [Feature](https://github.com/TeunvK/BlokTech/wiki/Feature)
