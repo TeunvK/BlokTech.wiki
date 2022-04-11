@@ -19,3 +19,7 @@
 ## Application
  - [Feature](https://github.com/TeunvK/BlokTech/wiki/Feature)
  - [Routing](https://github.com/TeunvK/BlokTech/wiki/Routing)
+
+## Client-side
+ - [Progressive Enhancement](https://github.com/TeunvK/BlokTech/wiki/Progressive-Enhancement)
+ - [Web-API's](https://github.com/TeunvK/BlokTech/wiki/Web-API)
