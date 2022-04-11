@@ -24,3 +24,5 @@
  - [Progressive Enhancement](https://github.com/TeunvK/BlokTech/wiki/Progressive-Enhancement)
  - [Web-API's](https://github.com/TeunvK/BlokTech/wiki/Web-API)
 
+## Sources used
+ - [Sources](https://github.com/TeunvK/BlokTech/wiki/sources)
