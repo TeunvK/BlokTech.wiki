@@ -1,7 +1,7 @@
 <p align="center">
  <img src="https://github.com/TeunvK/BlokTech/blob/main/assets/logo.png" width="800">
 </p>
-<h1 align="center">Welcome on my wiki!</h1>  
+<h1 align="center">Welcome to my wiki!</h1>  
   
 ## Concept
  - [Job stories](https://github.com/TeunvK/BlokTech/wiki/Job-Stories) 
