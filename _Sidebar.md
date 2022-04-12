@@ -1,3 +1,5 @@
+# Home
+- [Home](https://github.com/TeunvK/BlokTech/wiki)
 ## Concept
  - [Job stories](https://github.com/TeunvK/BlokTech/wiki/Job-Stories) 
  - [Requirement list](https://github.com/TeunvK/BlokTech/wiki/Requirement-List)
