@@ -18,9 +18,16 @@
 ## Tech
  - [NodeJS](https://github.com/TeunvK/BlokTech/wiki/NodeJS)
  - [Handlebars](https://github.com/TeunvK/BlokTech/wiki/Handlebars)
- - [Scss](https://github.com/TeunvK/BlokTech/wiki/Scss)
+ - [Scss](https://github.com/TeunvK/BlokTech/wiki/css-preprocessor)
  - [MongoDB + Mongoose](https://github.com/TeunvK/BlokTech/wiki/Mongoose)
 
 ## Application
  - [Feature](https://github.com/TeunvK/BlokTech/wiki/Feature)
  - [Routing](https://github.com/TeunvK/BlokTech/wiki/Routing)
+
+## Client-side
+ - [Progressive Enhancement](https://github.com/TeunvK/BlokTech/wiki/Progressive-Enhancement)
+ - [API's](https://github.com/TeunvK/BlokTech/wiki/API)
+
+## Sources used
+ - [Sources](https://github.com/TeunvK/BlokTech/wiki/sources)
