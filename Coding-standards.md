@@ -17,3 +17,28 @@ Some coding standards I aim to apply
 - Add comments
 - Const -> let
 - full words variable and function with lower first case
+
+
+## Class naming 
+
+As for class naming I wanted to try the [BEM](https://css-tricks.com/bem-101/) class naming.
+Which stands for Block, Element, Modifier
+An example of how this would look:  
+````CSS
+/* Block component */
+.btn {}
+
+/* Element that depends upon the block */ 
+.btn__price {}
+.btn__text {}
+
+/* Modifier that changes the style of the block */
+.btn--orange {} 
+.btn--big {}
+````
+````HTML
+<a class="btn btn--big btn--orange" href="https://css-tricks.com">
+  <span class="btn__price">$9.99</span>
+  <span class="btn__text">Subscribe</span>
+</a>
+````
