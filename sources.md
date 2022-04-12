@@ -1,5 +1,6 @@
 # images
 - [Graceful degradation + PE](https://www.mavenecommerce.com/2017/10/31/progressive-enhancement-vs-graceful-degradation/)
+- [Git](https://git-scm.com/)
 
 # articles:  
 - [Progressive enhancement (matuzo)](https://www.matuzo.at/blog/beauty-of-progressive-enhancement/)
