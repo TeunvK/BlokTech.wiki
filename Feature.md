@@ -1,3 +1,4 @@
+# matching
 I decided to create the matching feature.
 First I started with creating a wireflow with some styling.
 
@@ -22,3 +23,5 @@ The html was made with handlebars expressions and "each" helper.
   (still using placeholder images)  
 
 ![Randomizer](https://github.com/TeunvK/BlokTech/blob/main/assets/matching_app.gif)
+
+# searching and adding tv-shows
