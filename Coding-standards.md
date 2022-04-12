@@ -22,7 +22,13 @@ Some coding standards I aim to apply
 ## Class naming 
 
 As for class naming I wanted to try the [BEM](https://css-tricks.com/bem-101/) class naming.
-Which stands for Block, Element, Modifier
+Which stands for Block, Element, Modifier.
+
+Some reasons on why I wanted to implement this  
+- Consitent
+- Gives an idea on how something would look if you see the HTML
+- To improve my class naming and write cleaner code  
+  
 An example of how this would look:  
 ````CSS
 /* Block component */
