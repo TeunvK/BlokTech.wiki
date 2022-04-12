@@ -13,7 +13,7 @@
 ## Tech
  - [NodeJS](https://github.com/TeunvK/BlokTech/wiki/NodeJS)
  - [Handlebars](https://github.com/TeunvK/BlokTech/wiki/Handlebars)
- - [Scss](https://github.com/TeunvK/BlokTech/wiki/Scss)
+ - [Scss](https://github.com/TeunvK/BlokTech/wiki/css-preprocessor)
  - [MongoDB + Mongoose](https://github.com/TeunvK/BlokTech/wiki/Mongoose)
 
 ## Application
