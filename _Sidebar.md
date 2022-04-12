@@ -1,7 +1,7 @@
 ## Concept
  - [Job stories](https://github.com/TeunvK/BlokTech/wiki/Job-Stories) 
  - [Requirement list](https://github.com/TeunvK/BlokTech/wiki/Requirement-List)
- - [Similair apps](https://github.com/TeunvK/BlokTech/wiki/similair_apps)
+ - [Similair apps](https://github.com/TeunvK/BlokTech/wiki/similair-apps)
  - [Wireframe](https://github.com/TeunvK/BlokTech/wiki/Wireframe)
 
 ## Config
