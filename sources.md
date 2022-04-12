@@ -21,6 +21,7 @@
 - [Delete modal](https://www.w3schools.com/howto/howto_css_delete_modal.asp)
 - [mdn](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs)
 - [FreeCodeCamp (node)](https://www.freecodecamp.org/news/tag/node/)
+- [thecodebarbarian (mongoose)](https://thecodebarbarian.com/how-find-works-in-mongoose.html)
 
 # Other
 - [api](https://www.episodate.com/api)
